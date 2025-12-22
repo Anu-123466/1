@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Cyber Attack Statistics</title>
+</head>
+<body>
+    <h1>Cyber Attack Statistics</h1>
+
+    <table border="1">
+        <tr>
+            <th>Attack Type</th>
+            <th>Risk Level</th>
+            <th>Prevention</th>
+        </tr>
+        <tr>
+            <td>Phishing</td>
+            <td>High</td>
+            <td>Email Filtering</td>
+        </tr>
+        <tr>
+            <td>Malware</td>
+            <td>Medium</td>
+            <td>Antivirus</td>
+        </tr>
+        <tr>
+            <td>DDoS</td>
+            <td>High</td>
+            <td>Firewall</td>
+        </tr>
+    </table>
+</body>
+</html>
+
+
