@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Security Feedback</title>
+</head>
+<body>
+    <h1>Security Feedback Form</h1>
+
+    <form method="POST" action="#">
+        <label>Email:</label><br>
+        <input type="email" name="email"><br><br>
+
+        <label>Security Concern:</label><br>
+        <textarea name="message" rows="4" cols="40"></textarea><br><br>
+
+        <input type="submit" value="Submit Feedback">
+    </form>
+</body>
+</html>
